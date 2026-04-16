@@ -1,0 +1,1 @@
+# fastfetch-ascii-art
